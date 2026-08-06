@@ -1,0 +1,36 @@
+squad: "pesquisa-de-dores"
+
+steps:
+  - step: 1
+    name: "fixar-alvo-e-destino"
+    file: "steps/step-01-fixar-alvo-e-destino.md"
+    type: "checkpoint"
+
+  - step: 2
+    name: "mapear-fontes-e-retrato"
+    file: "steps/step-02-mapear-fontes-e-retrato.md"
+    type: "agent"
+    agent: "rita-retrato"
+
+  - step: 3
+    name: "diagnosticar-dores"
+    file: "steps/step-03-diagnosticar-dores.md"
+    type: "agent"
+    agent: "diego-diagnostico"
+    on_reject: 2
+
+  - step: 4
+    name: "cruzar-e-abrir"
+    file: "steps/step-04-cruzar-e-abrir.md"
+    type: "agent"
+    agent: "vera-vitrine"
+    on_reject: 3
+
+  - step: 5
+    name: "aprovacao-final"
+    file: "steps/step-05-aprovacao-final.md"
+    type: "checkpoint"
+
+checkpoints:
+  - 1
+  - 5

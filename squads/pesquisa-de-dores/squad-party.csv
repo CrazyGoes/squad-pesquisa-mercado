@@ -1,0 +1,4 @@
+id,name,title,icon,execution,path
+rita-retrato,Rita Retrato,Mapeadora de Fontes,📊,subagent,./agents/rita-retrato.agent.md
+diego-diagnostico,Diego Diagnóstico,Leitor das Dores,🩺,subagent,./agents/diego-diagnostico.agent.md
+vera-vitrine,Vera Vitrine,Estrategista de Abertura e Cruzamento,🎯,subagent,./agents/vera-vitrine.agent.md

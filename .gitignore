@@ -1,0 +1,9 @@
+node_modules/
+.env
+*.pdf
+*.html
+squads/*/output/
+squads/*/state.json
+squads/*/_investigations/
+_opensquad/_browser_profile/
+_opensquad/dashboard/node_modules/

@@ -1,0 +1,9 @@
+{
+  "name": "opensquad-project",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "marked": "^18.0.6",
+    "playwright": "^1.58.2"
+  }
+}

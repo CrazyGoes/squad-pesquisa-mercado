@@ -1,0 +1,16 @@
+code: "pesquisa-de-dores"
+name: "Pesquisa de Dores"
+description: "Squad que caça pesquisas e relatórios de mercado JÁ PUBLICADOS sobre um nicho ou público (panorama setorial, benchmark, pesquisa de associação/instituto) E a voz de primeira pessoa (avaliação de app, Reddit, Reclame Aqui, GetNinjas) e devolve o retrato completo do momento do mercado: as dores de quem opera o negócio e de quem é cliente dele (queixa E busca), como o nicho usa IA (ou se ainda não usa de forma objetiva), para onde o mercado vai e o que está acontecendo agora — em [FATO]/[HIPÓTESE] com denominador, mais onde você entra e os ângulos de abertura testados pelo teste dos 8 segundos. Não mapeia concorrente, site ou landing page — isso é cobertura de outro squad/pipeline. Serve tanto pra pesquisa de mercado que embasa uma oferta (pesquisas/<tema>/dores.md) quanto pra frente de conteúdo (conteudo/<tema>/dores.md) — o destino é sempre perguntado, nunca inferido. Aprovado o dores.md, entrega o PDF com todos os dados. Roda com WebSearch + WebFetch + Jina Reader (custo zero)."
+icon: "🩹"
+
+pipeline_entry: "pipeline/pipeline.yaml"
+
+skills:
+  - web_search
+  - web_fetch
+
+data:
+  - pipeline/data/metodo-de-pesquisa.md
+  - pipeline/data/criterios-de-selecao.md
+  - pipeline/data/anti-patterns.md
+  - pipeline/data/output-examples.md
